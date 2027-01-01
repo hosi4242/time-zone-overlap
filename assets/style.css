@@ -280,6 +280,17 @@ th { color: var(--color-muted); font-size: .74rem; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 
+/* Embedded ToolMingle mode: let the host page own the header, language control, theme, and page width. */
+:root[data-embed="true"] body { background: transparent; }
+:root[data-embed="true"] .site-header,
+:root[data-embed="true"] .seo-content,
+:root[data-embed="true"] .site-footer { display: none !important; }
+:root[data-embed="true"] .header-inner,
+:root[data-embed="true"] .page-shell,
+:root[data-embed="true"] .site-footer { width: 100%; }
+:root[data-embed="true"] .page-shell { padding: 0; margin: 0; }
+:root[data-embed="true"] .panel:first-child { margin-top: 0; }
+
 /* Browser test output */
 #output {
   white-space: pre-wrap;
